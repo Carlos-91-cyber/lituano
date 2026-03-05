@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIETUVIŲ KALBA · Master Class: Alfabeto y Pronunciación del Lituano</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --verde-bosque: #1e4d2e;
+            --ambar: #e6b422;
+            --rojo-ladrillo: #9b4a2e;
+            --azul-baltico: #3a6793;
+            --gris-pizarra: #2c3e50;
+            --beige-papel: #f9f5e8;
+            --texto-oscuro: #1a2a1f;
+            --texto-claro: #f4f1de;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background: linear-gradient(145deg, #0b2b1a 0%, #1a4a2e 100%);
+            min-height: 100vh;
+            padding: 30px;
+            color: #1e2a1e;
+        }
+
+        .master-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: var(--beige-papel);
+            border-radius: 40px 40px 30px 30px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0, 20, 0, 0.5);
+            position: relative;
+        }
+
+        /* ===== PORTADA CINEMATOGRÁFICA ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--verde-bosque) 0%, var(--azul-baltico) 50%, var(--rojo-ladrillo) 100%);
+            color: white;
+            padding: 100px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 8px solid var(--ambar);
+        }
+
+        .hero::before {
+            content: 'Ą Č Ę Ė Į Š Ų Ū Ž';
+            position: absolute;
+            top: 20px;
+            left: 0;
+            right: 0;
+            font-size: 12em;
+            color: rgba(255, 255, 255, 0.08);
+            white-space: nowrap;
+            transform: rotate(-3deg) scale(1.2);
+            pointer-events: none;
+            font-weight: 800;
+            letter-spacing: 15px;
+            font-family: 'Arial Unicode MS', 'Times New Roman', serif;
+        }
+
+        .hero h1 {
+            font-size: 4.2em;
+            margin-bottom: 20px;
+            text-shadow: 5px 5px 0 rgba(0, 0, 0, 0.3);
+            letter-spacing: 4px;
+            position: relative;
+            z-index: 2;
+            font-weight: 900;
+        }
+
+        .hero .sub {
+            font-size: 1.8em;
+            margin-bottom: 40px;
+            font-weight: 300;
+            background: rgba(0, 0, 0, 0.3);
+            display: inline-block;
+            padding: 15px 40px;
+            border-radius: 60px;
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .badge-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .badge {
+            background: rgba(230, 180, 34, 0.2);
+            border: 2px solid var(--ambar);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1em;
+            backdrop-filter: blur(8px);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .badge:hover {
+            background: var(--ambar);
+            color: var(--verde-bosque);
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 15px 30px rgba(230, 180, 34, 0.4);
+        }
+
+        .badge i { margin-right: 10px; font-style: normal; }
+
+        /* ===== NAVEGACIÓN FLOTANTE ===== */
+        .nav-float {
+            background: rgba(30, 45, 30, 0.95);
+            backdrop-filter: blur(15px);
+            padding: 20px 50px;
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+            border-bottom: 3px solid var(--ambar);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-float a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            padding: 12px 24px;
+            border-radius: 40px;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid transparent;
+        }
+
+        .nav-float a:hover {
+            background: var(--ambar);
+            color: var(--verde-bosque);
+            border-color: white;
+            transform: translateY(-2px);
+        }
+
+        /* ===== CONTENIDO PRINCIPAL ===== */
+        .main-content {
+            padding: 70px 60px;
+            background: var(--beige-papel);
+        }
+
+        /* ===== TÍTULOS DE SECCIÓN ===== */
+        .section-title {
+            font-size: 2.8em;
+            margin-bottom: 40px;
+            padding-left: 25px;
+            border-left: 12px solid var(--ambar);
+            color: var(--verde-bosque);
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .section-title span {
+            background: var(--ambar);
+            color: var(--verde-bosque);
+            width: 60px;
+            height: 60px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 1.5em;
+        }
+
+        /* ===== PLAN SEMANAL MEJORADO ===== */
+        .week-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 15px;
+            margin: 50px 0;
+        }
+
+        .week-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px 15px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 40, 0, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border-bottom: 6px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .week-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--ambar), var(--rojo-ladrillo), var(--azul-baltico));
+        }
+
+        .week-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 30px 50px rgba(30, 77, 46, 0.3);
+        }
+
+        .week-day {
+            font-size: 2.2em;
+            font-weight: 900;
+            color: var(--verde-bosque);
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+
+        .week-topic {
+            font-weight: 700;
+            color: var(--rojo-ladrillo);
+            margin: 15px 0 10px;
+            font-size: 1.2em;
+        }
+
+        .week-desc {
+            font-size: 0.9em;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* ===== TARJETAS DE ACTIVIDAD ===== */
+        .actividad {
+            margin-bottom: 70px;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .actividad:hover {
+            box-shadow: 0 30px 70px rgba(30, 77, 46, 0.25);
+        }
+
+        .act-header {
+            padding: 30px 40px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .act-num {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.8em;
+            font-weight: 900;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            color: var(--verde-bosque);
+            border: 4px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .act-title h3 {
+            font-size: 2em;
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+
+        .act-title p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .act-body {
+            padding: 50px;
+            background: white;
+        }
+
+        /* Colores por actividad - esquema báltico */
+        .act1 { background: linear-gradient(135deg, var(--verde-bosque), #2a6b3a); color: white; }
+        .act2 { background: linear-gradient(135deg, var(--ambar), #c9a227); color: var(--verde-bosque); }
+        .act3 { background: linear-gradient(135deg, var(--rojo-ladrillo), #b55a3a); color: white; }
+        .act4 { background: linear-gradient(135deg, var(--azul-baltico), #4a7fb3); color: white; }
+        .act5 { background: linear-gradient(135deg, var(--gris-pizarra), #3e5a6f); color: white; }
+
+        .act2 .act-num { color: var(--ambar); }
+        .act3 .act-num { color: var(--rojo-ladrillo); }
+        .act4 .act-num { color: var(--azul-baltico); }
+        .act5 .act-num { color: var(--gris-pizarra); }
+
+        /* ===== TABLAS ÉPICAS ===== */
+        .letter-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            font-size: 1em;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .letter-table th {
+            background: var(--verde-bosque);
+            color: white;
+            padding: 18px 20px;
+            font-weight: 700;
+            font-size: 1.1em;
+            text-align: left;
+        }
+
+        .letter-table td {
+            padding: 18px 20px;
+            border-bottom: 1px solid #e0e0e0;
+            vertical-align: middle;
+            background: white;
+        }
+
+        .letter-table tr:hover td {
+            background: #f0f7e6;
+        }
+
+        .lithuanian-letter {
+            font-family: 'Arial Unicode MS', 'Times New Roman', serif;
+            font-size: 2.8em;
+            font-weight: bold;
+            color: var(--rojo-ladrillo);
+            display: block;
+            text-align: center;
+            line-height: 1;
+        }
+
+        .translit {
+            background: #f0f0f0;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-family: 'Courier New', monospace;
+            color: var(--verde-bosque);
+        }
+
+        .ipa {
+            background: #e3f2fd;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            color: #0b4a7a;
+            font-weight: 600;
+        }
+
+        /* ===== TARJETAS DE PARES MÍNIMOS ===== */
+        .pair-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .pair-card {
+            background: #f8f4e9;
+            border-left: 8px solid var(--ambar);
+            padding: 25px;
+            border-radius: 16px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .pair-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 30px rgba(230, 180, 34, 0.2);
+        }
+
+        .pair-item {
+            text-align: center;
+        }
+
+        .pair-lith {
+            font-size: 2.8em;
+            font-weight: bold;
+            color: var(--rojo-ladrillo);
+            font-family: 'Arial Unicode MS', serif;
+        }
+
+        .pair-translit {
+            font-size: 1.2em;
+            color: #666;
+            margin-top: 8px;
+        }
+
+        .vs {
+            font-weight: 900;
+            color: var(--ambar);
+            font-size: 1.8em;
+            text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        /* ===== LABORATORIO FONÉTICO ===== */
+        .lab-box {
+            background: linear-gradient(145deg, #f0f7ff, #e6f0fa);
+            border: 3px solid var(--azul-baltico);
+            border-radius: 25px;
+            padding: 40px;
+            margin: 30px 0;
+            box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.02), 0 10px 25px rgba(0, 50, 100, 0.1);
+        }
+
+        .lab-box h4 {
+            color: var(--azul-baltico);
+            margin-bottom: 25px;
+            font-size: 1.8em;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: 700;
+        }
+
+        .audio-sim {
+            background: #2c3e50;
+            color: white;
+            border-radius: 40px;
+            padding: 15px 25px;
+            display: inline-block;
+            font-weight: 600;
+            margin: 10px 0;
+        }
+
+        .option-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .option-btn {
+            background: white;
+            border: 3px solid var(--azul-baltico);
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .option-btn:hover {
+            background: var(--azul-baltico);
+            color: white;
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(58, 103, 147, 0.4);
+        }
+
+        /* ===== CONSEJOS Y ADVERTENCIAS ===== */
+        .tip {
+            background: #fff9e6;
+            border-left: 8px solid var(--ambar);
+            padding: 22px 28px;
+            border-radius: 16px;
+            margin: 25px 0;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            font-size: 1.1em;
+        }
+
+        .tip strong {
+            color: #856404;
+            font-size: 1.2em;
+        }
+
+        .warning {
+            background: #ffe6e6;
+            border-left-color: #dc3545;
+        }
+
+        .warning strong {
+            color: #721c24;
+        }
+
+        .lithuanian-example {
+            font-family: 'Arial Unicode MS', serif;
+            font-size: 2.2em;
+            color: var(--rojo-ladrillo);
+            background: #f8f4e9;
+            padding: 8px 18px;
+            border-radius: 12px;
+            display: inline-block;
+            margin: 0 8px;
+            font-weight: bold;
+        }
+
+        /* ===== TARJETAS DE SONIDOS ===== */
+        .sound-card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            margin: 20px 0;
+            border: 2px solid var(--verde-bosque);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        .sound-title {
+            color: var(--verde-bosque);
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .sound-desc {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        /* ===== SOLUCIONARIO ===== */
+        .solutions {
+            background: linear-gradient(135deg, var(--verde-bosque), #0e3b1e);
+            color: white;
+            padding: 50px;
+            border-radius: 30px;
+            margin: 50px 0;
+        }
+
+        .solutions h3 {
+            color: var(--ambar);
+            font-size: 2.5em;
+            margin-bottom: 30px;
+        }
+
+        .sol-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px 25px;
+            margin: 15px 0;
+            border-radius: 16px;
+            border-left: 6px solid var(--ambar);
+            backdrop-filter: blur(5px);
+        }
+
+        .sol-correct {
+            color: #a3ffa3;
+            font-weight: 700;
+            font-size: 1.2em;
+        }
+
+        /* ===== REFERENCIAS A LIBROS ===== */
+        .refs {
+            background: white;
+            padding: 50px;
+            border-radius: 30px;
+            margin: 40px 0;
+            border: 3px solid var(--ambar);
+        }
+
+        .ref-card {
+            background: #f9f5e8;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 20px;
+            border-left: 10px solid var(--rojo-ladrillo);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .ref-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 15px 35px rgba(155, 74, 46, 0.2);
+        }
+
+        .ref-card h4 {
+            color: var(--rojo-ladrillo);
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .ref-pages {
+            background: var(--ambar);
+            color: var(--verde-bosque);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: 700;
+            margin: 10px 0;
+        }
+
+        .yt-link {
+            display: inline-block;
+            background: #ff0000;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 700;
+            margin: 8px 0;
+            transition: all 0.3s ease;
+        }
+
+        .yt-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(255, 0, 0, 0.3);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--gris-pizarra);
+            color: #aaa;
+            text-align: center;
+            padding: 50px;
+            font-size: 1.1em;
+        }
+
+        hr {
+            border: 3px solid var(--ambar);
+            margin: 50px 0;
+            border-radius: 3px;
+        }
+
+        @media (max-width: 1200px) {
+            .week-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5em; }
+            .main-content { padding: 30px; }
+            .week-grid { grid-template-columns: repeat(2, 1fr); }
+            .act-header { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="master-container">
+
+    <!-- ===== HERO ÉPICO CON AMBAR BÁLTICO ===== -->
+    <div class="hero">
+        <h1>🇱🇹 LIETUVIŲ KALBA</h1>
+        <div class="sub">MASTER CLASS: ALFABETO Y PRONUNCIACIÓN DEL LITUANO</div>
+        <div class="badge-container">
+            <span class="badge"><i>🔤</i> 32 LETRAS</span>
+            <span class="badge"><i>🎭</i> VOCALES NASALES (ĄĘĮŲ)</span>
+            <span class="badge"><i>⚡</i> CONSONANTES CON CARÓN (ČŠŽ)</span>
+            <span class="badge"><i>🗣️</i> ENTONACIÓN BÁLTICA</span>
+            <span class="badge"><i>📖</i> BASADO EN: Dambriūnas, Ramonienė</span>
+        </div>
+    </div>
+
+    <!-- ===== NAVEGACIÓN FLOTANTE ===== -->
+    <div class="nav-float">
+        <a href="#plan">📅 PLAN SEMANAL</a>
+        <a href="#act1">1️⃣ ALFABETO</a>
+        <a href="#act2">2️⃣ VOCALES NASALES</a>
+        <a href="#act3">3️⃣ Č Š Ž</a>
+        <a href="#act4">4️⃣ SONORAS / SORDAS</a>
+        <a href="#act5">5️⃣ ENTONACIÓN</a>
+        <a href="#solutions">📌 RESPUESTAS</a>
+        <a href="#refs">📚 LIBROS</a>
+    </div>
+
+    <div class="main-content">
+
+        <!-- ===== PLAN DE ESTUDIO SEMANAL (7 DÍAS) ===== -->
+        <div class="weekly-section" id="plan">
+            <h2 class="section-title"><span>📅</span> PLAN DE INMERSIÓN: 7 DÍAS · 45 MIN DIARIOS</h2>
+            <div class="week-grid">
+                <div class="week-card">
+                    <div class="week-day">1</div>
+                    <div class="week-topic">VOCALES SIMPLES</div>
+                    <div class="week-desc">A, E, I, O, U · Sonidos básicos · Comparación con español</div>
+                </div>
+                <div class="week-card">
+                    <div class="week-day">2</div>
+                    <div class="week-topic">VOCALES CON OGONEK</div>
+                    <div class="week-desc">Ą, Ę, Į, Ų · Las nasales históricas · Pronunciación como largas</div>
+                </div>
+                <div class="week-card">
+                    <div class="week-day">3</div>
+                    <div class="week-topic">CONSONANTES BÁSICAS</div>
+                    <div class="week-desc">B, C, D, F, G, H, K, L, M, N, P, R, S, T, V, Z</div>
+                </div>
+                <div class="week-card">
+                    <div class="week-day">4</div>
+                    <div class="week-topic">LAS TRES REINAS: Č Š Ž</div>
+                    <div class="week-desc">Č = CH · Š = SH · Ž = J francesa (el gran desafío)</div>
+                </div>
+                <div class="week-card">
+                    <div class="week-day">5</div>
+                    <div class="week-topic">SONORAS VS SORDAS</div>
+                    <div class="week-desc">B/P, D/T, G/K · Prueba de vibración</div>
+                </div>
+                <div class="week-card">
+                    <div class="week-day">6</div>
+                    <div class="week-topic">LA H ASPIRADA</div>
+                    <div class="week-desc">Como en inglés "house" · Diferencia con español</div>
+                </div>
+                <div class="week-card">
+                    <div class="week-day">7</div>
+                    <div class="week-topic">ENTONACIÓN + ACENTO</div>
+                    <div class="week-desc">Preguntas vs afirmaciones · Acento libre lituano</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== ACTIVIDAD 1: ALFABETO COMPLETO (32 LETRAS) ===== -->
+        <div class="actividad" id="act1">
+            <div class="act-header act1">
+                <div class="act-num">1</div>
+                <div class="act-title">
+                    <h3>🔤 EL ALFABETO LITUANO COMPLETO</h3>
+                    <p>32 letras · Agrupadas por familias fonéticas · Transcripción IPA</p>
+                </div>
+            </div>
+            <div class="act-body">
+                <p>El alfabeto lituano utiliza el alfabeto latino con 32 letras. Aquí las presentamos agrupadas <strong>por tipo de sonido</strong> para facilitar el aprendizaje visual y auditivo.</p>
+
+                <table class="letter-table">
+                    <thead>
+                        <tr>
+                            <th>Tipo</th>
+                            <th>Letra</th>
+                            <th>Nombre</th>
+                            <th>Transliteración</th>
+                            <th>IPA</th>
+                            <th>Descripción para hispanohablantes</th>
+                            <th>Ejemplo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Vocales simples -->
+                        <tr><td rowspan="5"><strong>Vocales Simples</strong></td><td><span class="lithuanian-letter">A a</span></td><td>a</td><td class="translit">a</td><td class="ipa">/ɑ/</td><td>Como la 'a' española, pero más profunda</td><td>aš (yo)</td></tr>
+                        <tr><td><span class="lithuanian-letter">E e</span></td><td>e</td><td class="translit">e</td><td class="ipa">/ɛ/</td><td>Como 'e' española, abierta</td><td>ežys (erizo)</td></tr>
+                        <tr><td><span class="lithuanian-letter">I i</span></td><td>i</td><td class="translit">i</td><td class="ipa">/i/</td><td>Como 'i' española</td><td>idėja (idea)</td></tr>
+                        <tr><td><span class="lithuanian-letter">O o</span></td><td>o</td><td class="translit">o</td><td class="ipa">/ɔ/</td><td>Como 'o' española, cerrada</td><td>oras (aire)</td></tr>
+                        <tr><td><span class="lithuanian-letter">U u</span></td><td>u</td><td class="translit">u</td><td class="ipa">/u/</td><td>Como 'u' española</td><td>upė (río)</td></tr>
+                        
+                        <!-- Vocales con ogonek -->
+                        <tr><td rowspan="4"><strong>Vocales con Ogonek</strong></td><td><span class="lithuanian-letter">Ą ą</span></td><td>a nosinė</td><td class="translit">ą</td><td class="ipa">/ɑː/</td><td>Larga, históricamente nasal (como fr. "temps")</td><td>ką (qué)</td></tr>
+                        <tr><td><span class="lithuanian-letter">Ę ę</span></td><td>e nosinė</td><td class="translit">ę</td><td class="ipa">/ɛː/</td><td>Larga, nasal histórica (como fr. "vin")</td><td>kęsti (soportar)</td></tr>
+                        <tr><td><span class="lithuanian-letter">Į į</span></td><td>i nosinė</td><td class="translit">į</td><td class="ipa">/iː/</td><td>'i' larga, nasal histórica</td><td>į (hacia)</td></tr>
+                        <tr><td><span class="lithuanian-letter">Ų ų</span></td><td>u nosinė</td><td class="translit">ų</td><td class="ipa">/uː/</td><td>'u' larga, nasal histórica</td><td>rąstų (troncos)</td></tr>
+                        
+                        <!-- Consonantes especiales -->
+                        <tr><td rowspan="3"><strong>Consonantes con Carón</strong></td><td><span class="lithuanian-letter">Č č</span></td><td>čė</td><td class="translit">č</td><td class="ipa">/tʃ/</td><td>Como 'ch' en "chico"</td><td>čia (aquí)</td></tr>
+                        <tr><td><span class="lithuanian-letter">Š š</span></td><td>eš</td><td class="translit">š</td><td class="ipa">/ʃ/</td><td>Como 'sh' en "show"</td><td>šeima (familia)</td></tr>
+                        <tr><td><span class="lithuanian-letter">Ž ž</span></td><td>žė</td><td class="translit">ž</td><td class="ipa">/ʒ/</td><td>Como 'j' francesa en "jour"</td><td>žmogus (hombre)</td></tr>
+                        
+                        <!-- Consonantes que cambian -->
+                        <tr><td><strong>Consonante especial</strong></td><td><span class="lithuanian-letter">C c</span></td><td>cė</td><td class="translit">c</td><td class="ipa">/ts/</td><td>⚠️ Como 'ts' en alemán, NO como 'c' española</td><td>cukrus (azúcar)</td></tr>
+                        <tr><td><strong>H aspirada</strong></td><td><span class="lithuanian-letter">H h</span></td><td>ha</td><td class="translit">h</td><td class="ipa">/h/</td><td>⚠️ Aspirada, como inglés "house"</td><td>horizontas</td></tr>
+                        
+                        <!-- Resto de consonantes -->
+                        <tr><td rowspan="12"><strong>Consonantes regulares</strong></td>
+                            <td><span class="lithuanian-letter">B b</span></td><td>bė</td><td class="translit">b</td><td class="ipa">/b/</td><td>Como español</td><td>brolis (hermano)</td></tr>
+                        <tr><td><span class="lithuanian-letter">D d</span></td><td>dė</td><td class="translit">d</td><td class="ipa">/d/</td><td>Como español</td><td>du (dos)</td></tr>
+                        <tr><td><span class="lithuanian-letter">F f</span></td><td>ef</td><td class="translit">f</td><td class="ipa">/f/</td><td>Como español</td><td>faktas (hecho)</td></tr>
+                        <tr><td><span class="lithuanian-letter">G g</span></td><td>gė</td><td class="translit">g</td><td class="ipa">/g/</td><td>Como español</td><td>geras (bueno)</td></tr>
+                        <tr><td><span class="lithuanian-letter">K k</span></td><td>kė</td><td class="translit">k</td><td class="ipa">/k/</td><td>Como español</td><td>kas (quién)</td></tr>
+                        <tr><td><span class="lithuanian-letter">L l</span></td><td>el</td><td class="translit">l</td><td class="ipa">/l/</td><td>Como español</td><td>labas (hola)</td></tr>
+                        <tr><td><span class="lithuanian-letter">M m</span></td><td>em</td><td class="translit">m</td><td class="ipa">/m/</td><td>Como español</td><td>mama (mamá)</td></tr>
+                        <tr><td><span class="lithuanian-letter">N n</span></td><td>en</td><td class="translit">n</td><td class="ipa">/n/</td><td>Como español</td><td>namas (casa)</td></tr>
+                        <tr><td><span class="lithuanian-letter">P p</span></td><td>pė</td><td class="translit">p</td><td class="ipa">/p/</td><td>Como español</td><td>parkas (parque)</td></tr>
+                        <tr><td><span class="lithuanian-letter">R r</span></td><td>er</td><td class="translit">r</td><td class="ipa">/r/</td><td>Vibrante, como español</td><td>rytas (mañana)</td></tr>
+                        <tr><td><span class="lithuanian-letter">S s</span></td><td>es</td><td class="translit">s</td><td class="ipa">/s/</td><td>Como español</td><td>sūnus (hijo)</td></tr>
+                        <tr><td><span class="lithuanian-letter">T t</span></td><td>tė</td><td class="translit">t</td><td class="ipa">/t/</td><td>Como español</td><td>tu (tú)</td></tr>
+                        <tr><td><span class="lithuanian-letter">V v</span></td><td>vė</td><td class="translit">v</td><td class="ipa">/v/</td><td>Como español (labiodental)</td><td>vanduo (agua)</td></tr>
+                        <tr><td><span class="lithuanian-letter">Z z</span></td><td>zė</td><td class="translit">z</td><td class="ipa">/z/</td><td>Como español</td><td>zona (zona)</td></tr>
+                    </tbody>
+                </table>
+
+                <div class="tip">
+                    <strong>💡 CLAVE VISUAL:</strong> Las letras con <strong>ogonek</strong> (ĄĘĮŲ) son el alma del lituano. Aunque hoy se pronuncian como vocales largas, su origen nasal les da un color único. Las letras con <strong>carón</strong> (ČŠŽ) son las que más van a desafiar tu oído.
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== ACTIVIDAD 2: VOCALES NASALES (ĄĘĮŲ) ===== -->
+        <div class="actividad" id="act2">
+            <div class="act-header act2">
+                <div class="act-num">2</div>
+                <div class="act-title">
+                    <h3>🎭 VOCALES CON OGONEK: Ą, Ę, Į, Ų</h3>
+                    <p>Las vocales largas con historia nasal · El color del Báltico</p>
+                </div>
+            </div>
+            <div class="act-body">
+                <div class="sound-card">
+                    <div class="sound-title">Las cuatro reinas nasales</div>
+                    <div class="sound-desc">
+                        <div>
+                            <span class="lithuanian-example">Ą ą</span>
+                            <p><strong>Pronunciación:</strong> /ɑː/ - 'a' larga, como si la estiraras</p>
+                            <p><em>Ejemplo:</em> ką (qué), darbą (trabajo)</p>
+                            <p><strong>Francés:</strong> "temps" (la 'a' larga)</p>
+                        </div>
+                        <div>
+                            <span class="lithuanian-example">Ę ę</span>
+                            <p><strong>Pronunciación:</strong> /ɛː/ - 'e' larga, abierta</p>
+                            <p><em>Ejemplo:</em> kęsti (soportar), tęsti (continuar)</p>
+                            <p><strong>Francés:</strong> "vin" (la 'e' nasalizada)</p>
+                        </div>
+                        <div>
+                            <span class="lithuanian-example">Į į</span>
+                            <p><strong>Pronunciación:</strong> /iː/ - 'i' larga</p>
+                            <p><em>Ejemplo:</em> į (hacia), įdomus (interesante)</p>
+                        </div>
+                        <div>
+                            <span class="lithuanian-example">Ų ų</span>
+                            <p><strong>Pronunciación:</strong> /uː/ - 'u' larga</p>
+                            <p><em>Ejemplo:</em> rąstų (de los troncos), būtų (sería)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <table class="letter-table">
+                    <thead>
+                        <tr>
+                            <th>Palabra</th>
+                            <th>Pronunciación</th>
+                            <th>Significado</th>
+                            <th>Consejo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="lithuanian-letter">ką</span></td><td class="ipa">/kɑː/</td><td>qué</td><td>Alarga la 'a' como si preguntaras sorprendido</td></tr>
+                        <tr><td><span class="lithuanian-letter">tą</span></td><td class="ipa">/tɑː/</td><td>ese/a</td><td>La 'ą' da peso gramatical (acusativo)</td></tr>
+                        <tr><td><span class="lithuanian-letter">ręka</span></td><td class="ipa">/rɛːkɑ/</td><td>mano (acusativo)</td><td>Nota la 'ę' larga</td></tr>
+                    </tbody>
+                </table>
+
+                <div class="lab-box">
+                    <h4>🎧 LABORATORIO: Ą vs A</h4>
+                    <p><strong>Ejercicio 2A:</strong> Escucha la diferencia de duración</p>
+                    <div class="pair-grid">
+                        <div class="pair-card">
+                            <div class="pair-item"><span class="pair-lith">ka</span><div class="pair-translit">ka (que, conjunción)</div></div>
+                            <div class="vs">VS</div>
+                            <div class="pair-item"><span class="pair-lith">ką</span><div class="pair-translit">ką (qué, acusativo)</div></div>
+                        </div>
+                        <div class="pair-card">
+                            <div class="pair-item"><span class="pair-lith">tas</span><div class="pair-translit">tas (ese)</div></div>
+                            <div class="vs">VS</div>
+                            <div class="pair-item"><span class="pair-lith">tą</span><div class="pair-translit">tą (ese/a acus.)</div></div>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <span class="option-btn" onclick="alert('¡Correcto! ą es más larga que a.')">A) ka (corta)</span>
+                        <span class="option-btn" onclick="alert('¡Exacto! La ą es larga, siéntela.')">B) ką (larga) ✓</span>
+                    </div>
+                </div>
+
+                <div class="tip warning">
+                    <strong>⚠️ ERROR COMÚN:</strong> No acortes las vocales con ogonek. En lituano, la diferencia entre "a" y "ą" puede cambiar el caso gramatical. "Aš noriu ką" (quiero qué) es muy diferente de "Aš noriu ka" (quiero como).
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== ACTIVIDAD 3: Č Š Ž - EL GRAN DESAFÍO ===== -->
+        <div class="actividad" id="act3">
+            <div class="act-header act3">
+                <div class="act-num">3</div>
+                <div class="act-title">
+                    <h3>⚡ LAS TRES REINAS: Č, Š, Ž</h3>
+                    <p>Consonantes con carón · El mayor reto para hispanohablantes</p>
+                </div>
+            </div>
+            <div class="act-body">
+                <div class="sound-card">
+                    <div class="sound-title">La familia de las sibilantes lituanas</div>
+                    <div class="sound-desc">
+                        <div>
+                            <span class="lithuanian-example">Č č</span>
+                            <p><strong>Sonido:</strong> /tʃ/ - "ch" española</p>
+                            <p><em>Ejemplo:</em> čia (aquí), laikas (tiempo)</p>
+                            <p><strong>Como en:</strong> "chico", "mucho"</p>
+                        </div>
+                        <div>
+                            <span class="lithuanian-example">Š š</span>
+                            <p><strong>Sonido:</strong> /ʃ/ - "sh" inglesa</p>
+                            <p><em>Ejemplo:</em> šeima (familia), šuo (perro)</p>
+                            <p><strong>Como en:</strong> "show", "shampoo"</p>
+                        </div>
+                        <div>
+                            <span class="lithuanian-example">Ž ž</span>
+                            <p><strong>Sonido:</strong> /ʒ/ - "j" francesa</p>
+                            <p><em>Ejemplo:</em> žmogus (hombre), žiema (invierno)</p>
+                            <p><strong>Como en:</strong> francés "jour", inglés "measure"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 style="margin: 30px 0 15px; color: var(--rojo-ladrillo);">Pares mínimos: La diferencia es TODO</h4>
+                <div class="pair-grid">
+                    <div class="pair-card">
+                        <div class="pair-item"><span class="pair-lith">šia</span><div class="pair-translit">šia (esta)</div></div>
+                        <div class="vs">≠</div>
+                        <div class="pair-item"><span class="pair-lith">čia</span><div class="pair-translit">čia (aquí)</div></div>
+                    </div>
+                    <div class="pair-card">
+                        <div class="pair-item"><span class="pair-lith">šuo</span><div class="pair-translit">šuo (perro)</div></div>
+                        <div class="vs">≠</div>
+                        <div class="pair-item"><span class="pair-lith">žuo</span><div class="pair-translit">(no existe)</div></div>
+                    </div>
+                    <div class="pair-card">
+                        <div class="pair-item"><span class="pair-lith">mašina</span><div class="pair-translit">mašina (coche)</div></div>
+                        <div class="vs">≠</div>
+                        <div class="pair-item"><span class="pair-lith">mažina</span><div class="pair-translit">mažina (reduce)</div></div>
+                    </div>
+                    <div class="pair-card">
+                        <div class="pair-item"><span class="pair-lith">rašyti</span><div class="pair-translit">rašyti (escribir)</div></div>
+                        <div class="vs">≠</div>
+                        <div class="pair-item"><span class="pair-lith">ražyti</span><div class="pair-translit">(raro)</div></div>
+                    </div>
+                </div>
+
+                <div class="lab-box">
+                    <h4>🧪 LABORATORIO DE LA Ž</h4>
+                    <p>La <span class="lithuanian-example">Ž ž</span> es el sonido más difícil para hispanohablantes. No existe en español.</p>
+                    <p><strong>Técnica:</strong> Di "sh" (š), pero ahora VIBRA tus cuerdas vocales. Pon dos dedos en tu garganta: con Š NO vibra, con Ž SÍ vibra.</p>
+                    <div class="option-group">
+                        <span class="option-btn" onclick="alert('Incorrecto. Š es sordo, sin vibración.')">Š (sordo)</span>
+                        <span class="option-btn" onclick="alert('¡Correcto! Ž es sonoro. Siente la vibración.')">Ž (sonoro) ✓</span>
+                    </div>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 TRUCO:</strong> Para Ž, imagina que estás imitando el zumbido de una abeja, pero con la lengua en posición de "sh". Es el mismo sonido que la 's' en inglés "mea<span style="text-decoration:underline;">s</span>ure".
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== ACTIVIDAD 4: SONORAS VS SORDAS + H ASPIRADA ===== -->
+        <div class="actividad" id="act4">
+            <div class="act-header act4">
+                <div class="act-num">4</div>
+                <div class="act-title">
+                    <h3>🔊 SONORAS VS SORDAS · LA H ASPIRADA</h3>
+                    <p>Diferenciación crucial: B/P, D/T, G/K · La H que sopla</p>
+                </div>
+            </div>
+            <div class="act-body">
+                <table class="letter-table">
+                    <thead>
+                        <tr>
+                            <th>Sonora (vibra)</th>
+                            <th>Ejemplo</th>
+                            <th>Sorda (no vibra)</th>
+                            <th>Ejemplo</th>
+                            <th>Prueba</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="lithuanian-letter">B b</span></td><td>brolis</td><td><span class="lithuanian-letter">P p</span></td><td>parkas</td><td>B vibra, P solo aire</td></tr>
+                        <tr><td><span class="lithuanian-letter">D d</span></td><td>du</td><td><span class="lithuanian-letter">T t</span></td><td>tu</td><td>D vibra, T es sorda</td></tr>
+                        <tr><td><span class="lithuanian-letter">G g</span></td><td>geras</td><td><span class="lithuanian-letter">K k</span></td><td>kas</td><td>G vibra, K no</td></tr>
+                    </tbody>
+                </table>
+
+                <div class="sound-card">
+                    <div class="sound-title">La H aspirada: ¡que no se te olvide!</div>
+                    <p>En español, la H es muda. En lituano, la <span class="lithuanian-example">H h</span> es aspirada, como en inglés "house" o alemán "Haus".</p>
+                    <p><strong>Ejemplos:</strong> horizontas, humoras, hiena</p>
+                    <div class="lab-box">
+                        <h4>🔥 PRUEBA DE LA VELA</h4>
+                        <p>Enciende una vela. Di "horizontas" con H aspirada. La llama debe moverse. Si no se mueve, no estás aspirando.</p>
+                        <div class="option-group">
+                            <span class="option-btn" onclick="alert('Correcto! H aspirada mueve la llama.')">H como "house" ✓</span>
+                            <span class="option-btn" onclick="alert('Incorrecto. La H española es muda.')">H muda española</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tip warning">
+                    <strong>⚠️ ATENCIÓN:</strong> En lituano, confundir B con P puede cambiar la palabra: "būti" (ser) vs "pūti" (pudrirse). ¡Practica la diferencia!
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== ACTIVIDAD 5: ENTONACIÓN BÁSICA Y ACENTO ===== -->
+        <div class="actividad" id="act5">
+            <div class="act-header act5">
+                <div class="act-num">5</div>
+                <div class="act-title">
+                    <h3>📈 ENTONACIÓN BÁSICA · EL ACENTO LIBRE</h3>
+                    <p>La música del lituano · Acento agudo y circunflejo</p>
+                </div>
+            </div>
+            <div class="act-body">
+                <div class="sound-card">
+                    <div class="sound-title">Acento tónico: libre y significativo</div>
+                    <p>El lituano tiene acento libre: puede caer en cualquier sílaba. Además, hay dos tipos de acento:</p>
+                    <ul style="margin-left: 20px; font-size: 1.1em;">
+                        <li><strong>Acento agudo (´):</strong> tono ascendente (ˊ)</li>
+                        <li><strong>Acento circunflejo (ˆ):</strong> tono descendente (ˆ)</li>
+                    </ul>
+                    <p><strong>Ejemplo clásico:</strong> výras (hombre, agudo) vs vyras (otro significado). ¡La diferencia tonal cambia la palabra!</p>
+                </div>
+
+                <div class="sound-card">
+                    <div class="sound-title">Entonación de frase: preguntas vs afirmaciones</div>
+                    <div class="pair-grid">
+                        <div class="pair-card">
+                            <div class="pair-item">
+                                <span class="pair-lith">Tu esi lietuvis?</span>
+                                <div class="pair-translit">¿Eres lituano?</div>
+                                <div class="ipa">↗️ (sube al final)</div>
+                            </div>
+                        </div>
+                        <div class="pair-card">
+                            <div class="pair-item">
+                                <span class="pair-lith">Aš esu lietuvis.</span>
+                                <div class="pair-translit">Soy lituano.</div>
+                                <div class="ipa">↘️ (baja al final)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lab-box">
+                    <h4>🎤 LABORATORIO DE ENTONACIÓN</h4>
+                    <p><strong>Ejercicio 5A:</strong> ¿Sube o baja?</p>
+                    <p>Frase: "Ar jis kalba lietuviškai?" (¿Habla lituano?)</p>
+                    <div class="option-group">
+                        <span class="option-btn" onclick="alert('¡Correcto! Las preguntas sin partícula interrogativa suben al final.')">↗️ Sube ✓</span>
+                        <span class="option-btn" onclick="alert('Incorrecto. Las afirmaciones bajan. Esta es pregunta.')">↘️ Baja</span>
+                    </div>
+                </div>
+
+                <div class="tip">
+                    <strong>🎯 CLAVE:</strong> Escucha mucha música lituana y podcasts. La entonación se absorbe con la escucha activa.
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== SOLUCIONARIO ÉPICO ===== -->
+        <div class="solutions" id="solutions">
+            <h3>📌 SOLUCIONARIO OFICIAL · ATSAKYMAI</h3>
+            <div class="sol-item"><strong>Actividad 1:</strong> El alfabeto tiene 32 letras. Las 12 vocales incluyen A, E, I, O, U (simples) y Ą, Ę, Į, Ų (con ogonek). Las consonantes con carón son Č, Š, Ž.</div>
+            <div class="sol-item"><strong>Actividad 2 (Nasales):</strong> Ą = /ɑː/ (larga), Ę = /ɛː/, Į = /iː/, Ų = /uː/. La diferencia entre "ką" y "ka" es de longitud y caso gramatical.</div>
+            <div class="sol-item"><strong>Actividad 3 (Č Š Ž):</strong> Č = /tʃ/ (ch), Š = /ʃ/ (sh), Ž = /ʒ/ (j francesa). La Ž es sonora (vibra), la Š es sorda.</div>
+            <div class="sol-item"><strong>Actividad 4 (Sonoras/Sordas):</strong> B/D/G vibran; P/T/K no vibran. La H lituana es aspirada, como en inglés.</div>
+            <div class="sol-item"><strong>Actividad 5 (Entonación):</strong> "Ar jis kalba lietuviškai?" es pregunta → sube al final (↗️).</div>
+        </div>
+
+        <!-- ===== REFERENCIAS A LIBROS (con páginas exactas) ===== -->
+        <div class="refs" id="refs">
+            <h2 style="color: var(--verde-bosque); font-size: 2.5em; margin-bottom: 30px;">📚 REFERENCIA A LIBROS · PAGRINDINIAI ŠALTINIAI</h2>
+
+            <div class="ref-card">
+                <h4>📘 Introduction to Modern Lithuanian (Dambriūnas, Klimas, Schmalstieg)</h4>
+                <span class="ref-pages">Páginas 1-38: Alfabeto y Pronunciación</span>
+                <p><strong>Capítulo 1 (pp. 1-15):</strong> Exhaustiva explicación de las 32 letras, con énfasis en las vocales nasales y las consonantes palatales. Incluye ejercicios de transcripción fonética.</p>
+                <p><strong>Sección 1.3 (pp. 22-30):</strong> Los sonidos Č, Š, Ž - descripción articulatoria detallada con diagramas de posición de la lengua.</p>
+                <p><strong>Apéndice fonético (pp. 450-460):</strong> Tablas de correspondencia entre IPA y ortografía lituana.</p>
+            </div>
+
+            <div class="ref-card">
+                <h4>📗 Colloquial Lithuanian (Ramonienė, Press)</h4>
+                <span class="ref-pages">Unidad 1: pp. 1-22 · El alfabeto y la pronunciación</span>
+                <p><strong>Unidad 1, sección "The alphabet":</strong> Presentación visual de cada letra con ejemplos grabados (disponibles en el CD del libro).</p>
+                <p><strong>Ejercicios 1-5 (pp. 8-15):</strong> Práctica de pares mínimos con Č/Š/Ž y vocales nasales. Incluye pistas de audio para cada ejercicio.</p>
+                <p><strong>Diálogos iniciales (pp. 16-22):</strong> Primeras conversaciones con transliteración y énfasis en entonación.</p>
+            </div>
+
+            <div class="ref-card">
+                <h4>📙 Lithuanian: A Comprehensive Grammar (Ramonienė, Pribušauskaitė, et al.)</h4>
+                <span class="ref-pages">Sección de Fonología: pp. 1-35</span>
+                <p><strong>Capítulo 1 (Fonética):</strong> La explicación más académica del sistema vocálico lituano, incluyendo la diferencia entre acento agudo y circunflejo.</p>
+                <p><strong>Tabla 1.2 (p. 12):</strong> Comparación sistemática de todos los fonemas del lituano con ejemplos y su transcripción IPA.</p>
+                <p><strong>Reglas de acentuación (pp. 28-35):</strong> Cómo el acento libre afecta la morfología y el significado.</p>
+            </div>
+
+            <div class="ref-card">
+                <h4>🎧 Pimsleur Lithuanian (Audio Course)</h4>
+                <span class="ref-pages">Lecciones 1-5: Introducción a la pronunciación</span>
+                <p><strong>Lección 1:</strong> Repetición de vocales simples y nasales con hablantes nativos. Método de shadowing (repetición inmediata).</p>
+                <p><strong>Lecciones 2-3:</strong> Práctica intensiva de Č, Š, Ž en contexto conversacional.</p>
+            </div>
+
+            <h3 style="margin-top: 40px; color: var(--rojo-ladrillo);">▶️ RECURSOS MULTIMEDIA (SIMULADOS)</h3>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <a href="#" class="yt-link" style="background: #c4302b;">🔴 YouTube: "Lithuanian Alphabet by Lina"</a>
+                <a href="#" class="yt-link" style="background: #c4302b;">🔴 YouTube: "How to pronounce Č, Š, Ž"</a>
+                <a href="#" class="yt-link" style="background: #005a9c;">📱 App: "Lietuviškai - Aprende lituano"</a>
+                <a href="#" class="yt-link" style="background: #4caf50;">🌐 Forvo: Búsqueda de palabras lituanas</a>
+            </div>
+
+            <div class="tip" style="margin-top: 30px;">
+                <strong>🎯 PLAN DE ESTUDIO CON LIBROS:</strong> Usa <em>Colloquial Lithuanian</em> para práctica diaria (30 min), <em>Introduction to Modern Lithuanian</em> para comprensión profunda los fines de semana, y el <em>Pimsleur</em> para entrenamiento auditivo en el coche.
+            </div>
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer">
+            <p style="font-size: 1.3em; color: white; margin-bottom: 20px;">🇱🇹 <strong style="color: var(--ambar);">SĖKMĖS MOKANTIS!</strong> 🇱🇹</p>
+            <p>¡Buena suerte aprendiendo lituano! Has completado la introducción a la fonética lituana.</p>
+            <p style="margin-top: 20px;">Recuerda: la práctica diaria de 15 minutos es mejor que 2 horas una vez por semana.</p>
+            <p style="margin-top: 30px; color: #777;">© 2026 · Instituto de Lenguas Bálticas · "Lietuva yra graži"</p>
+        </div>
+
+    </div> <!-- end main-content -->
+</div> <!-- end master-container -->
+
+<script>
+    // Mejora de interactividad
+    document.querySelectorAll('.option-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            // Efecto visual
+            this.style.transform = 'scale(0.95)';
+            setTimeout(() => this.style.transform = '', 200);
+            
+            // Feedback visual adicional
+            this.style.backgroundColor = '#2c3e50';
+            this.style.color = 'white';
+            setTimeout(() => {
+                this.style.backgroundColor = '';
+                this.style.color = '';
+            }, 500);
+        });
+    });
+
+    // Smooth scroll mejorado
+    document.querySelectorAll('.nav-float a').forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const target = document.querySelector(link.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Efecto de escritura en el título (opcional)
+    // (simulado)
+</script>
+
+</body>
+</html>
